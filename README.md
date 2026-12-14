@@ -125,7 +125,7 @@ Program Boolean Board
 Change switches and verify LED output
 
 ## OUTPUT
-<img width="1280" height="960" alt="image" src="https://github.com/user-attachments/assets/ef0f9a2c-d04c-45fe-b71b-e4a476159420" />
+
 
 ## RESULT
 The 8×1 multiplexer was successfully designed using 2×1 multiplexers, simulated in Vivado, and implemented on the Boolean Board (Spartan-7).
