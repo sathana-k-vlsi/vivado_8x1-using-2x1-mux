@@ -125,6 +125,7 @@ Program Boolean Board
 Change switches and verify LED output
 
 ## OUTPUT
+<img width="1096" height="607" alt="image" src="https://github.com/user-attachments/assets/6b5fcccf-1524-4139-bb1f-c8992e18600d" />
 
 
 ## RESULT
